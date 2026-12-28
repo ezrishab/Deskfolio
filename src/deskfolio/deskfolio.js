@@ -482,7 +482,7 @@ function t0({ className: t = "" }) {
   const r = z(null);
   return W(() => {
     const a = r.current;
-    a && !a.textContent && (a.textContent = "Megha");
+    a && !a.textContent && (a.textContent = "Rishab");
   }, []), /* @__PURE__ */ i("div", { className: `df-name-tag ${t}`.trim(), children: [
     /* @__PURE__ */ e("img", { className: "df-name-tag-img", src: DF_BASE + "stickers/items/hello-name-tag.svg", alt: "", draggable: !1, decoding: "async" }),
     /* @__PURE__ */ e(
@@ -494,7 +494,7 @@ function t0({ className: t = "" }) {
         suppressContentEditableWarning: !0,
         role: "textbox",
         "aria-label": "Name",
-        "data-ph": "Megha",
+        "data-ph": "Rishab",
         spellCheck: !1,
         onPointerDown: (a) => a.stopPropagation(),
         onClick: (a) => a.stopPropagation(),
@@ -801,7 +801,7 @@ const ke = {
   {
     // Grand Line desk: straw hat crew scatter
     id: "onepiece",
-    name: "One Piece",
+    name: "Adventure",
     thumb: DF_BASE + "stickers/sticker-onepiece.svg",
     items: [
       { src: B + "sticker-onepiece-strawhat.svg", width: "clamp(78px, 17vw, 240px)", rotate: -8, pos: { top: "6%", left: "3.5%" } },
@@ -850,10 +850,8 @@ const dt = [
     (((yt = ve.find((t) => t.id === "onepiece")) == null ? void 0 : yt.items) ?? []).map((t) => t.src).filter((t) => !t.startsWith("__component:"))
     // skip component placeholders
   ),
-  DF_BASE + "stickers/devices/github-ipad.svg",
+  DF_BASE + "stickers/devices/github-ipad.svg"
   // dev-activity iPad shell
-  DF_BASE + "megha-profile.jpg"
-  // about-page avatar
 ], c0 = ["onepiece", "workspace", "journal", "stationery"].map((t) => ve.find((r) => r.id === t)).filter((t) => !!t);
 function s0({ value: t, onChange: r }) {
   const a = re();
@@ -984,7 +982,7 @@ const Mt = [
   },
   {
     id: "onepiece",
-    name: "One Piece",
+    name: "Adventure",
     files: [
       "sticker-op-luffy.png",
       "sticker-op-luffy-head.png",
@@ -1085,7 +1083,7 @@ const Be = Mt.map((t) => ({ id: t.id, name: t.name })), Ye = (t) => /sticker-(cu
 ] }), m0 = (t) => /* @__PURE__ */ i("svg", { viewBox: "0 0 24 24", fill: "none", stroke: "currentColor", strokeWidth: "1.5", strokeLinecap: "round", strokeLinejoin: "round", "aria-hidden": "true", ...t, children: [
   /* @__PURE__ */ e("path", { d: "M10 13a5 5 0 0 0 7.1 0l2-2a5 5 0 0 0-7.1-7.1l-1.1 1.1" }),
   /* @__PURE__ */ e("path", { d: "M14 11a5 5 0 0 0-7.1 0l-2 2a5 5 0 0 0 7.1 7.1l1.1-1.1" })
-] }), He = "https://github.com/Meghamittal0920", ut = "df-dev-activity-link";
+] }), He = "https://github.com/ezrishab", ut = "df-dev-activity-link";
 function g0(t) {
   const r = t.trim();
   return r ? /^[a-z][a-z0-9+.-]*:\/\//i.test(r) ? r : `https://${r}` : He;
@@ -1978,9 +1976,9 @@ const Ve = (t, r, a) => [
     }
   },
   {
-    // Megha's One Piece wallpaper, pre-blurred
+    // Desk wallpaper, pre-blurred
     id: "op-red",
-    name: "Grand Line red",
+    name: "Crimson desk",
     swatch: "#ffffff",
     style: {
       backgroundColor: "#efebec",
@@ -1992,9 +1990,9 @@ const Ve = (t, r, a) => [
     }
   },
   {
-    // Megha's One Piece wallpaper, pre-blurred
+    // Desk wallpaper, pre-blurred
     id: "op-dark",
-    name: "Lights-out Luffy",
+    name: "Lights-out desk",
     swatch: "#1c1c1e",
     style: {
       backgroundColor: "#1c1c1e",
@@ -2150,17 +2148,15 @@ function _0() {
     /* @__PURE__ */ e(Q.div, { className: "df-roll df-roll-r", initial: { x: 0 }, animate: { x: "100.5%" }, transition: t, children: /* @__PURE__ */ e("span", { className: "df-roll-rod", children: /* @__PURE__ */ e("span", { className: "df-roll-sheen" }) }) })
   ] });
 }
-const A0 = (t) => /* @__PURE__ */ e("svg", { viewBox: "0 0 24 24", fill: "currentColor", "aria-hidden": "true", ...t, children: /* @__PURE__ */ e("path", { d: "M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" }) }), T0 = (t) => /* @__PURE__ */ i("svg", { viewBox: "0 0 24 24", fill: "currentColor", "aria-hidden": "true", ...t, children: [
-  /* @__PURE__ */ e("path", { d: "M7.03.084c-1.277.06-2.149.264-2.91.563a5.874 5.874 0 0 0-2.124 1.388 5.878 5.878 0 0 0-1.38 2.127C.321 4.926.12 5.8.064 7.076.008 8.354-.005 8.764.001 12.023c.007 3.259.021 3.667.083 4.947.061 1.277.264 2.149.563 2.911.308.789.72 1.457 1.388 2.123a5.872 5.872 0 0 0 2.129 1.38c.763.295 1.636.496 2.913.552 1.278.056 1.689.069 4.947.063 3.257-.007 3.668-.021 4.947-.082 1.28-.06 2.147-.265 2.91-.563a5.881 5.881 0 0 0 2.123-1.388 5.881 5.881 0 0 0 1.38-2.129c.295-.763.496-1.636.551-2.912.056-1.28.07-1.69.063-4.948-.006-3.258-.02-3.667-.081-4.947-.06-1.28-.264-2.148-.564-2.911a5.892 5.892 0 0 0-1.387-2.123 5.857 5.857 0 0 0-2.128-1.38C19.074.322 18.202.12 16.924.066 15.647.009 15.236-.006 11.977 0 8.718.008 8.31.021 7.03.084m.14 21.693c-1.17-.05-1.805-.245-2.228-.408a3.736 3.736 0 0 1-1.382-.895 3.695 3.695 0 0 1-.9-1.378c-.165-.423-.363-1.058-.417-2.228-.06-1.264-.072-1.644-.08-4.848-.006-3.204.006-3.583.062-4.848.05-1.169.246-1.805.408-2.228.216-.561.477-.96.895-1.382a3.705 3.705 0 0 1 1.379-.9c.423-.165 1.057-.361 2.227-.417 1.265-.06 1.644-.072 4.848-.08 3.203-.006 3.583.006 4.85.062 1.168.05 1.804.244 2.227.408.56.216.96.475 1.382.895.421.42.681.817.9 1.378.165.422.362 1.056.417 2.227.06 1.265.074 1.645.08 4.848.005 3.203-.006 3.583-.061 4.848-.051 1.17-.245 1.805-.408 2.23-.216.56-.477.96-.896 1.38a3.705 3.705 0 0 1-1.378.9c-.422.165-1.058.362-2.226.418-1.266.06-1.645.072-4.85.079-3.204.007-3.582-.006-4.848-.06m9.783-16.192a1.44 1.44 0 1 0 1.437-1.442 1.44 1.44 0 0 0-1.437 1.442M5.839 12.012a6.161 6.161 0 1 0 12.323-.024 6.162 6.162 0 0 0-12.323.024M8 12.008A4 4 0 1 1 12.008 16 4 4 0 0 1 8 12.008" })
-] }), $0 = (t) => /* @__PURE__ */ e("svg", { viewBox: "0 0 24 24", fill: "currentColor", "aria-hidden": "true", ...t, children: /* @__PURE__ */ e("path", { d: "M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z" }) }), O0 = (t) => /* @__PURE__ */ e("svg", { viewBox: "0 0 24 24", fill: "currentColor", "aria-hidden": "true", ...t, children: /* @__PURE__ */ e("path", { d: "M12 24C5.385 24 0 18.615 0 12S5.385 0 12 0s12 5.385 12 12-5.385 12-12 12zm10.12-10.358c-.35-.11-3.17-.953-6.384-.438 1.34 3.684 1.887 6.684 1.992 7.308 2.3-1.555 3.936-4.02 4.395-6.87zm-6.115 7.808c-.153-.9-.75-4.032-2.19-7.77l-.066.02c-5.79 2.015-7.86 6.025-8.04 6.4 1.73 1.358 3.92 2.166 6.29 2.166 1.42 0 2.77-.29 4-.814zm-11.62-2.58c.232-.4 3.045-5.055 8.332-6.765.135-.045.27-.084.405-.12-.26-.585-.54-1.167-.832-1.74C7.17 11.775 2.206 11.71 1.756 11.7l-.004.312c0 2.633.998 5.037 2.634 6.855zm-2.42-8.955c.46.008 4.683.026 9.477-1.248-1.698-3.018-3.53-5.558-3.8-5.928-2.868 1.35-5.01 3.99-5.676 7.17zM9.6 2.052c.282.38 2.145 2.914 3.822 6 3.645-1.365 5.19-3.44 5.373-3.702-1.81-1.61-4.19-2.586-6.795-2.586-.825 0-1.63.1-2.4.285zm10.335 3.483c-.218.29-1.935 2.493-5.724 4.04.24.49.47.985.68 1.486.08.18.15.36.22.53 3.41-.43 6.8.26 7.14.33-.02-2.42-.88-4.64-2.31-6.38z" }) }), H0 = /* @__PURE__ */ i("div", { className: "df-cover", children: [
+const A0 = (t) => /* @__PURE__ */ e("svg", { viewBox: "0 0 24 24", fill: "currentColor", "aria-hidden": "true", ...t, children: /* @__PURE__ */ e("path", { d: "M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" }) }), T0 = (t) => /* @__PURE__ */ e("svg", { viewBox: "0 0 24 24", fill: "currentColor", "aria-hidden": "true", ...t, children: /* @__PURE__ */ e("path", { d: "M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z" }) }), $0 = (t) => /* @__PURE__ */ e("svg", { viewBox: "0 0 24 24", fill: "currentColor", "aria-hidden": "true", ...t, children: /* @__PURE__ */ e("path", { d: "M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z" }) }), O0 = (t) => /* @__PURE__ */ e("svg", { viewBox: "0 0 24 24", fill: "currentColor", "aria-hidden": "true", ...t, children: /* @__PURE__ */ e("path", { d: "M12 24C5.385 24 0 18.615 0 12S5.385 0 12 0s12 5.385 12 12-5.385 12-12 12zm10.12-10.358c-.35-.11-3.17-.953-6.384-.438 1.34 3.684 1.887 6.684 1.992 7.308 2.3-1.555 3.936-4.02 4.395-6.87zm-6.115 7.808c-.153-.9-.75-4.032-2.19-7.77l-.066.02c-5.79 2.015-7.86 6.025-8.04 6.4 1.73 1.358 3.92 2.166 6.29 2.166 1.42 0 2.77-.29 4-.814zm-11.62-2.58c.232-.4 3.045-5.055 8.332-6.765.135-.045.27-.084.405-.12-.26-.585-.54-1.167-.832-1.74C7.17 11.775 2.206 11.71 1.756 11.7l-.004.312c0 2.633.998 5.037 2.634 6.855zm-2.42-8.955c.46.008 4.683.026 9.477-1.248-1.698-3.018-3.53-5.558-3.8-5.928-2.868 1.35-5.01 3.99-5.676 7.17zM9.6 2.052c.282.38 2.145 2.914 3.822 6 3.645-1.365 5.19-3.44 5.373-3.702-1.81-1.61-4.19-2.586-6.795-2.586-.825 0-1.63.1-2.4.285zm10.335 3.483c-.218.29-1.935 2.493-5.724 4.04.24.49.47.985.68 1.486.08.18.15.36.22.53 3.41-.43 6.8.26 7.14.33-.02-2.42-.88-4.64-2.31-6.38z" }) }), H0 = /* @__PURE__ */ i("div", { className: "df-cover", children: [
   /* @__PURE__ */ e("span", { className: "df-cover-band", "aria-hidden": "true" }),
   /* @__PURE__ */ i("div", { className: "df-cover-label", children: [
     /* @__PURE__ */ i("span", { className: "df-cover-mark", "aria-hidden": "true", children: [
-      /* @__PURE__ */ e("span", { className: "df-cover-mono", children: "MM" }),
+      /* @__PURE__ */ e("span", { className: "df-cover-mono", children: "RK" }),
       /* @__PURE__ */ e("svg", { className: "df-cover-cursor", viewBox: "0 0 24 24", fill: "currentColor", children: /* @__PURE__ */ e("path", { d: "M4.037 4.688a.495.495 0 0 1 .651-.651l16 6.5a.5.5 0 0 1-.063.947l-6.124 1.58a2 2 0 0 0-1.438 1.435l-1.579 6.126a.5.5 0 0 1-.947.063z" }) })
     ] }),
-    /* @__PURE__ */ e("p", { className: "df-cover-title", children: "Megha Mittal" }),
-    /* @__PURE__ */ e("span", { className: "df-cover-sub", children: "anime + code" }),
+    /* @__PURE__ */ e("p", { className: "df-cover-title", children: "Rishab Kumar" }),
+    /* @__PURE__ */ e("span", { className: "df-cover-sub", children: "flutter + java + react" }),
     /* @__PURE__ */ e("span", { className: "df-cover-lines", "aria-hidden": "true" })
   ] }),
   /* @__PURE__ */ i("span", { className: "df-cover-hint", children: [
@@ -2178,12 +2174,12 @@ const A0 = (t) => /* @__PURE__ */ e("svg", { viewBox: "0 0 24 24", fill: "curren
       /* @__PURE__ */ e("span", { className: "df-heart", "aria-hidden": "true", children: "♡" })
     ] }),
     /* @__PURE__ */ i("div", { className: "df-about-head", children: [
-      /* @__PURE__ */ e("span", { className: "df-avatar df-avatar--big", children: /* @__PURE__ */ e("img", { src: DF_BASE + "megha-profile.jpg", alt: "Megha Mittal", loading: "lazy", decoding: "async" }) }),
+      /* @__PURE__ */ e("span", { className: "df-avatar df-avatar--big", children: /* @__PURE__ */ "RK" }),
       /* @__PURE__ */ i("div", { children: [
-        /* @__PURE__ */ e(ue, { className: "df-name", placeholder: "your name", initial: "Megha Mittal" }),
+        /* @__PURE__ */ e(ue, { className: "df-name", placeholder: "your name", initial: "Rishab Kumar" }),
         /* @__PURE__ */ i("span", { className: "df-role", children: [
           /* @__PURE__ */ e(pe, {}),
-          " frontend developer · Noida"
+          " final-year BCA · Patna"
         ] })
       ] })
     ] }),
@@ -2192,13 +2188,13 @@ const A0 = (t) => /* @__PURE__ */ e("svg", { viewBox: "0 0 24 24", fill: "curren
       {
         className: "df-edit--body",
         placeholder: "a little about you…",
-        initial: "I build clean, responsive digital experiences with HTML, JavaScript, SQL & SAP — and anime tribute websites the internet keeps starring. I don't code anime, I watch anime ✨"
+        initial: "Final-year BCA student at CIMAGE Professional College, Patna (2024–2027). I build apps and web projects with Flutter, Java, React and Python — and I hold 31 certificates and badges, from IIT Bombay to MongoDB and Google."
       }
     ) }),
     /* @__PURE__ */ e("p", { className: "df-label df-label--push", children: "currently…" }),
     /* @__PURE__ */ i("span", { className: "df-date", children: [
       /* @__PURE__ */ e(De, {}),
-      " open to freelance & collabs"
+      " open to internships & entry-level IT roles"
     ] })
   ] }, "p0"),
   // spread 1 right: skills
@@ -2219,19 +2215,19 @@ const A0 = (t) => /* @__PURE__ */ e("svg", { viewBox: "0 0 24 24", fill: "curren
         /* @__PURE__ */ e("li", { className: "df-tag", children: "JavaScript" }),
         /* @__PURE__ */ e("li", { className: "df-tag", children: "TypeScript" }),
         /* @__PURE__ */ e("li", { className: "df-tag", children: "SQL" }),
-        /* @__PURE__ */ e("li", { className: "df-tag", children: "SAP" })
+        /* @__PURE__ */ e("li", { className: "df-tag", children: "Flutter" })
       ] })
     ] }),
     /* @__PURE__ */ i("div", { className: "df-card", children: [
       /* @__PURE__ */ i("p", { className: "df-card-title", children: [
         /* @__PURE__ */ e(De, {}),
-        " i care about"
+        " certificates"
       ] }),
       /* @__PURE__ */ i("ul", { className: "df-tags df-tags--blush", children: [
-        /* @__PURE__ */ e("li", { className: "df-tag", children: "clean UI" }),
-        /* @__PURE__ */ e("li", { className: "df-tag", children: "responsive design" }),
-        /* @__PURE__ */ e("li", { className: "df-tag", children: "anime aesthetics" }),
-        /* @__PURE__ */ e("li", { className: "df-tag", children: "storytelling" })
+        /* @__PURE__ */ e("li", { className: "df-tag", children: "31 certificates & badges" }),
+        /* @__PURE__ */ e("li", { className: "df-tag", children: "Spoken Tutorial, IIT Bombay" }),
+        /* @__PURE__ */ e("li", { className: "df-tag", children: "MongoDB · Google Analytics" }),
+        /* @__PURE__ */ e("li", { className: "df-tag", children: "HackerRank Java & React" })
       ] })
     ] })
   ] }, "p1"),
@@ -2240,17 +2236,17 @@ const A0 = (t) => /* @__PURE__ */ e("svg", { viewBox: "0 0 24 24", fill: "curren
     /* @__PURE__ */ e("h3", { className: "df-hello", children: "selected work" }),
     /* @__PURE__ */ i("div", { className: "df-proj", children: [
       /* @__PURE__ */ i("p", { className: "df-proj-head", children: [
-        /* @__PURE__ */ e($e, { href: "https://github.com/Meghamittal0920/Naruto-SageMode", variant: 0, children: "Naruto SageMode" }),
-        /* @__PURE__ */ e("span", { className: "df-proj-meta", children: "31★ on GitHub" })
+        /* @__PURE__ */ e($e, { href: "https://github.com/ezrishab/BCA-Placement-Prep", variant: 0, children: "BCA Placement Prep" }),
+        /* @__PURE__ */ e("span", { className: "df-proj-meta", children: "core CS + SQL" })
       ] }),
-      /* @__PURE__ */ e(ue, { className: "df-edit--body df-proj-desc", placeholder: "describe it…", initial: "An HTML/CSS/JS tribute to Sage Mode — my most-starred project, forked 16 times." })
+      /* @__PURE__ */ e(ue, { className: "df-edit--body df-proj-desc", placeholder: "describe it…", initial: "Placement revision notes — DBMS, operating systems, OOP in Java, SQL practice and a 30-day interview plan." })
     ] }),
     /* @__PURE__ */ i("div", { className: "df-proj", children: [
       /* @__PURE__ */ i("p", { className: "df-proj-head", children: [
-        /* @__PURE__ */ e($e, { href: "https://github.com/Meghamittal0920/One-Piece-3D-Website", variant: 2, children: "One Piece 3D" }),
+        /* @__PURE__ */ e($e, { href: "https://github.com/ezrishab/DSA-in-Java", variant: 2, children: "DSA in Java" }),
         /* @__PURE__ */ e("span", { className: "df-proj-meta", children: "TypeScript" })
       ] }),
-      /* @__PURE__ */ e(ue, { className: "df-edit--body df-proj-desc", placeholder: "describe it…", initial: "A 3D One Piece website — set sail with the Straw Hats in the browser." })
+      /* @__PURE__ */ e(ue, { className: "df-edit--body df-proj-desc", placeholder: "describe it…", initial: "Data structures and algorithms solved in Java, each with the approach and time/space complexity explained." })
     ] })
   ] }, "p2"),
   // spread 2 right: more work
@@ -2259,46 +2255,46 @@ const A0 = (t) => /* @__PURE__ */ e("svg", { viewBox: "0 0 24 24", fill: "curren
     /* @__PURE__ */ e("h3", { className: "df-hello df-hello--lilac", children: "more work" }),
     /* @__PURE__ */ i("div", { className: "df-proj", children: [
       /* @__PURE__ */ i("p", { className: "df-proj-head", children: [
-        /* @__PURE__ */ e($e, { href: "https://github.com/Meghamittal0920/Zoro-King-of-hell", variant: 3, children: "Zoro: King of Hell" }),
-        /* @__PURE__ */ e("span", { className: "df-proj-meta", children: "fan page" })
+        /* @__PURE__ */ e($e, { href: "https://github.com/ezrishab/Campus-Library-System", variant: 3, children: "Campus Library System" }),
+        /* @__PURE__ */ e("span", { className: "df-proj-meta", children: "Java + PostgreSQL" })
       ] }),
-      /* @__PURE__ */ e(ue, { className: "df-edit--body df-proj-desc", placeholder: "describe it…", initial: "Three swords, one page. A dark, cinematic tribute to the future King of Hell." })
+      /* @__PURE__ */ e(ue, { className: "df-edit--body df-proj-desc", placeholder: "describe it…", initial: "A library management system in Java OOP — books, members, issue/return and late-fine calculation, backed by PostgreSQL." })
     ] }),
     /* @__PURE__ */ i("div", { className: "df-proj", children: [
       /* @__PURE__ */ i("p", { className: "df-proj-head", children: [
-        /* @__PURE__ */ e($e, { href: "https://github.com/Meghamittal0920/Gojo", variant: 1, children: "Gojo & Sukuna" }),
-        /* @__PURE__ */ e("span", { className: "df-proj-meta", children: "JJK duo" })
+        /* @__PURE__ */ e($e, { href: "https://github.com/ezrishab/StreamFlix-Flutter", variant: 1, children: "StreamFlix" }),
+        /* @__PURE__ */ e("span", { className: "df-proj-meta", children: "Flutter app" })
       ] }),
-      /* @__PURE__ */ e(ue, { className: "df-edit--body df-proj-desc", placeholder: "describe it…", initial: "Twin Jujutsu Kaisen tributes — the honored one and the King of Curses, both in pure HTML/CSS/JS." })
+      /* @__PURE__ */ e(ue, { className: "df-edit--body df-proj-desc", placeholder: "describe it…", initial: "A Flutter streaming app UI — home feed, content rows, search and detail screens. Backend is still in progress while I learn it." })
     ] }),
     /* @__PURE__ */ i("p", { className: "df-sig", children: [
-      "…and more on the shelf ",
+      "…plus Deskfolio (this site) and World Clock Dashboard on my GitHub ",
       /* @__PURE__ */ e("span", { className: "df-heart", "aria-hidden": "true", children: "♡" })
     ] })
   ] }, "p3"),
   // spread 3 left: experience timeline
   /* @__PURE__ */ i("div", { className: "df-page", children: [
-    /* @__PURE__ */ e("h3", { className: "df-hello", children: "experience" }),
+    /* @__PURE__ */ e("h3", { className: "df-hello", children: "my journey" }),
     /* @__PURE__ */ i("ul", { className: "df-xp", children: [
       /* @__PURE__ */ i("li", { className: "df-xp-row", children: [
         /* @__PURE__ */ e("span", { className: "df-xp-dot", "aria-hidden": "true" }),
         /* @__PURE__ */ i("div", { children: [
-          /* @__PURE__ */ e("p", { className: "df-xp-role", children: "Frontend Developer" }),
-          /* @__PURE__ */ e("p", { className: "df-xp-meta", children: "Wiley · now" })
+          /* @__PURE__ */ e("p", { className: "df-xp-role", children: "BCA, Computer Applications" }),
+          /* @__PURE__ */ e("p", { className: "df-xp-meta", children: "CIMAGE Professional College, Patna · 2024–2027" })
         ] })
       ] }),
       /* @__PURE__ */ i("li", { className: "df-xp-row", children: [
         /* @__PURE__ */ e("span", { className: "df-xp-dot", "aria-hidden": "true" }),
         /* @__PURE__ */ i("div", { children: [
-          /* @__PURE__ */ e("p", { className: "df-xp-role", children: "Open-source Anime Web Projects" }),
-          /* @__PURE__ */ e("p", { className: "df-xp-meta", children: "GitHub · 11 repos, 100+ stars" })
+          /* @__PURE__ */ e("p", { className: "df-xp-role", children: "31 Certificates & Badges" }),
+          /* @__PURE__ */ e("p", { className: "df-xp-meta", children: "IIT Bombay · MongoDB · Google · Microsoft · HackerRank" })
         ] })
       ] }),
       /* @__PURE__ */ i("li", { className: "df-xp-row", children: [
         /* @__PURE__ */ e("span", { className: "df-xp-dot", "aria-hidden": "true" }),
         /* @__PURE__ */ i("div", { children: [
-          /* @__PURE__ */ e("p", { className: "df-xp-role", children: "HTML · JavaScript · SQL · SAP" }),
-          /* @__PURE__ */ e("p", { className: "df-xp-meta", children: "building clean, responsive experiences" })
+          /* @__PURE__ */ e("p", { className: "df-xp-role", children: "Flutter · Java · React · Python" }),
+          /* @__PURE__ */ e("p", { className: "df-xp-meta", children: "open to internships — Patna, remote or anywhere in India" })
         ] })
       ] })
     ] })
@@ -2315,19 +2311,19 @@ const A0 = (t) => /* @__PURE__ */ e("svg", { viewBox: "0 0 24 24", fill: "curren
       {
         className: "df-edit--body",
         placeholder: "a friendly note…",
-        initial: "Got a project, a collab idea, or just want to argue about the strongest Straw Hat? I'd love to hear from you."
+        initial: "Looking for an intern or entry-level developer? I speak English, Hindi and Punjabi — and I would love to hear from you."
       }
     ),
     /* @__PURE__ */ i("ul", { className: "df-links", children: [
-      /* @__PURE__ */ e("li", { children: /* @__PURE__ */ i("a", { className: "df-link", href: "https://github.com/Meghamittal0920", target: "_blank", rel: "noreferrer", children: [
+      /* @__PURE__ */ e("li", { children: /* @__PURE__ */ i("a", { className: "df-link", href: "https://github.com/ezrishab", target: "_blank", rel: "noreferrer", children: [
         /* @__PURE__ */ e(A0, {}),
         " GitHub"
       ] }) }),
-      /* @__PURE__ */ e("li", { children: /* @__PURE__ */ i("a", { className: "df-link", href: "https://instagram.com/meghamittal92000", target: "_blank", rel: "noreferrer", children: [
+      /* @__PURE__ */ e("li", { children: /* @__PURE__ */ i("a", { className: "df-link", href: "https://www.linkedin.com/in/ezrishab/", target: "_blank", rel: "noreferrer", children: [
         /* @__PURE__ */ e(T0, {}),
-        " Instagram"
+        " LinkedIn"
       ] }) }),
-      /* @__PURE__ */ e("li", { children: /* @__PURE__ */ i("a", { className: "df-link", href: "mailto:meghamittal563@gmail.com", children: [
+      /* @__PURE__ */ e("li", { children: /* @__PURE__ */ i("a", { className: "df-link", href: "mailto:rishabneo@gmail.com", children: [
         /* @__PURE__ */ e($0, {}),
         " Email"
       ] }) })
@@ -2346,7 +2342,7 @@ const A0 = (t) => /* @__PURE__ */ e("svg", { viewBox: "0 0 24 24", fill: "curren
       {
         className: "df-edit--body",
         placeholder: "a little note…",
-        initial: "This portfolio is a book you can actually open. It blooms apart, turns its pages on a spring, and shuts again — with a straw hat or two on the desk. Thanks for flipping through my little corner of the Grand Line."
+        initial: "This portfolio is a book you can actually open. It blooms apart, turns its pages on a spring, and shuts again. Built with React, TypeScript and Vite — thanks for flipping through my notebook."
       }
     ) }),
     /* @__PURE__ */ i("p", { className: "df-sig", children: [
