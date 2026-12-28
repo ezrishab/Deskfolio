@@ -1,26 +1,55 @@
 # Deskfolio — Personal Portfolio Website
 
-A personal portfolio website built with React and Vite to present my projects, skills and certifications in one place.
+An interactive notebook-style personal portfolio website presenting my projects, skills and certifications in one place, with a pull-cord light toggle and a desk scene.
 
 By **Rishab Kumar** — final-year BCA student, CIMAGE Professional College, Patna.
 
 ## Features
-- Clean, responsive single-page layout
-- Projects and skills sections
-- Fast development build with Vite HMR
+- Notebook-style portfolio: cover, about, skills, projects, journey and contact pages
+- Pull-cord light toggle (dark/light desk scene)
+- Projects section with GitHub links, strongest projects first
+- Skills and certifications card (31 certificates & badges)
+- Contact page with GitHub, LinkedIn and email
+- Responsive single-page layout, fast Vite build
 
-## Tech Stack
-- React
-- Vite
-- JavaScript / TypeScript
+## Tech stack
+- React 19 + TypeScript
+- Vite 8 (dev server and build)
+- Motion (animations) and PullCord (light toggle)
 - CSS
 
-## Run Locally
+## How to run
 ```bash
+git clone https://github.com/ezrishab/Deskfolio.git
+cd Deskfolio
 npm install
 npm run dev
 ```
 
+Production build:
+```bash
+npm run build
+npm run preview
+```
+
+## Project structure
+```
+src/
+  App.tsx          App shell and pull-cord light toggle
+  main.tsx         Entry point
+  deskfolio/       Notebook portfolio content and styles
+public/            Backgrounds, stickers and icons
+index.html         Page title and meta
+```
+
+## Future scope
+- Add live demo links for every project
+- Add a certificates gallery page
+- Deploy with a custom domain
+
 ## Author
+
+**Rishab Kumar** — final-year BCA student, CIMAGE Professional College, Patna (2024–2027). Open to internships and entry-level IT roles.
+
 - GitHub: https://github.com/ezrishab
 - LinkedIn: https://www.linkedin.com/in/ezrishab/

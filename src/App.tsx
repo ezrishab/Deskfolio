@@ -1,5 +1,3 @@
-// Vendored copy of deskfolio (dist build) so the notebook content, cover,
-// stickers, and links can be customized for Rishab Kumar.
 import { useState } from 'react'
 import { PullCord } from 'pullcord'
 import 'pullcord/pullcord.css'
