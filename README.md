@@ -2,6 +2,8 @@
 
 An interactive notebook-style personal portfolio website presenting my projects, skills and certifications in one place, with a pull-cord light toggle and a desk scene.
 
+Live: https://ezrishab.github.io/Deskfolio/
+
 By **Rishab Kumar** — final-year BCA student, CIMAGE Professional College, Patna.
 
 ## Features
@@ -10,6 +12,7 @@ By **Rishab Kumar** — final-year BCA student, CIMAGE Professional College, Pat
 - Projects section with GitHub links, strongest projects first
 - Skills and certifications card (31 certificates & badges)
 - Contact page with GitHub, LinkedIn and email
+- Live projects linked from the portfolio: World Clock Dashboard and BCA Placement Prep are deployed on GitHub Pages
 - Responsive single-page layout, fast Vite build
 
 ## Tech stack
