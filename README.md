@@ -56,3 +56,13 @@ index.html         Page title and meta
 
 - GitHub: https://github.com/ezrishab
 - LinkedIn: https://www.linkedin.com/in/ezrishab/
+
+## Connect with Rishab Kumar
+
+**Rishab Kumar (@ezrishab)** — Final-Year BCA Student at CIMAGE Professional College, Patna, India (2024–2027) · Flutter, Java, React, Python, DSA & DBMS · Open to Internships
+
+- 🌐 Website: https://ezrishab.github.io/
+- 💻 GitHub: https://github.com/ezrishab
+- 💼 LinkedIn: https://www.linkedin.com/in/ezrishab/
+- 📸 Instagram: https://www.instagram.com/ezrishab/
+- 🔵 Google Developer: https://g.dev/ezrishab
