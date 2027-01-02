@@ -4,6 +4,8 @@ An interactive notebook-style personal portfolio website presenting my projects,
 
 Live: https://ezrishab.github.io/Deskfolio/
 
+Main personal website: https://ezrishab.github.io/ · About: https://ezrishab.github.io/about/ · Projects: https://ezrishab.github.io/projects/
+
 By **Rishab Kumar** — final-year BCA student, CIMAGE Professional College, Patna.
 
 ## Features
@@ -44,6 +46,12 @@ src/
 public/            Backgrounds, stickers and icons
 index.html         Page title and meta
 ```
+
+## What I learned building this
+- Building an interactive single-page portfolio with React, TypeScript and Vite.
+- Animation and micro-interactions (pull-cord light toggle, page transitions) with Motion.
+- Presenting projects, skills and certifications clearly for recruiters, strongest work first.
+- Deploying a Vite app to GitHub Pages with GitHub Actions.
 
 ## Future scope
 - Add live demo links for every project
